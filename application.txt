@@ -1,0 +1,37 @@
+[2025-11-29 21:16:32] === Application Started ===
+[2025-11-29 21:16:32] No existing tasks file found, starting fresh
+[2025-11-29 21:16:52] === Application Started ===
+[2025-11-29 21:16:52] No existing tasks file found, starting fresh
+[2025-11-29 21:17:57] Saved 1 tasks to file
+[2025-11-29 21:17:57] Added task: hello world (ID: 1)
+[2025-11-29 21:19:01] Saved 1 tasks to file
+[2025-11-29 21:19:01] Updated task ID: 1
+[2025-11-29 21:19:26] Search for 'word' found 1 results
+[2025-11-29 21:19:35] Sorted tasks by Priority (Bubble Sort)
+[2025-11-29 21:20:33] Saved 1 tasks to file
+[2025-11-29 21:20:33] Updated task ID: 1
+[2025-11-29 21:20:59] Application closed by user
+[2025-11-29 21:20:59] === Application Ended ===
+[2025-11-29 21:21:06] === Application Started ===
+[2025-11-29 21:21:06] Loaded 1 tasks from file
+[2025-11-29 21:21:15] Saved 0 tasks to file
+[2025-11-29 21:21:15] Deleted task ID: 1
+[2025-11-29 21:21:20] Application closed by user
+[2025-11-29 21:21:20] === Application Ended ===
+[2025-11-29 21:21:31] === Application Started ===
+[2025-11-29 21:21:31] Loaded 0 tasks from file
+[2025-11-29 21:21:59] Saved 1 tasks to file
+[2025-11-29 21:21:59] Added task: demo title (ID: 1)
+[2025-11-29 21:36:44] === Application Started ===
+[2025-11-29 21:36:44] Loaded 1 tasks from file
+[2025-11-29 21:37:16] Saved 2 tasks to file
+[2025-11-29 21:37:16] Added task: sample task (ID: 2)
+[2025-11-29 21:37:27] === Application Started ===
+[2025-11-29 21:37:27] Loaded 2 tasks from file
+[2025-11-29 21:38:03] Saved 2 tasks to file
+[2025-11-29 21:38:03] Updated task ID: 2
+[2025-11-29 21:38:12] Saved 1 tasks to file
+[2025-11-29 21:38:12] Deleted task ID: 1
+[2025-11-29 21:38:23] Sorted tasks by Priority (Bubble Sort)
+[2025-11-29 21:38:54] Application closed by user
+[2025-11-29 21:38:54] === Application Ended ===
